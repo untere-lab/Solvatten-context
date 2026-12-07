@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "context_version": "0.1.0",
+  "name": "Solvatten-context",
+  "purpose": "Canonical, version-controlled public Solvatten knowledge for AI, people and automation.",
+  "repository": "https://github.com/untere-lab/Solvatten-context",
+  "canonical_branch": "main",
+  "visibility": "public",
+  "language": "en",
+  "supported_languages": [
+    "en",
+    "sv"
+  ],
+  "updated_on": "2026-12-07",
+  "review_due": "2027-03-07",
+  "authority": {
+    "scope": "Reviewed public Solvatten context on the canonical branch.",
+    "change_approval": "Maintainer review and pull-request merge.",
+    "evidence_meaning": "verified_public_source means checked against a public source, not independent scientific validation.",
+    "consumer_rule": "Pin a commit; resolve claim and source IDs; use only verified_public_source claims within their conditions and before review_due. Other statuses are excluded from factual output."
+  },
+  "entrypoints": {
+    "humans": "README.md",
+    "agents": "AGENTS.md",
+    "llms": "llms.txt",
+    "contributing": "CONTRIBUTING.md",
+    "governance": "governance/README.md",
+    "changelog": "CHANGELOG.md"
+  },
+  "registries": {
+    "sources": "evidence/sources.json",
+    "claims": "evidence/claims.json",
+    "terminology": "terminology/terms.json",
+    "projects": "projects/index.json"
+  },
+  "domains": {
+    "brand": "brand/README.md",
+    "technology": "technology/README.md",
+    "evidence": "evidence/README.md",
+    "impact": "impact/README.md",
+    "terminology": "terminology/README.md",
+    "communication": "communication/README.md",
+    "projects": "projects/README.md"
+  },
+  "validation": {
+    "command": "python3 scripts/validate_context.py",
+    "implementation": "scripts/validate_context.py"
+  },
+  "statuses": {
+    "verified_public_source": "Checked against a public source on checked_on; retain conditions and attribution.",
+    "needs_verification": "Conflicting or insufficient evidence; do not publish as an established fact.",
+    "needs_completion": "Required information is missing; do not fill gaps by inference.",
+    "deprecated": "Kept for traceability; do not use for current output."
+  },
+  "privacy": {
+    "classification": "public_only",
+    "excluded": [
+      "confidential business information",
+      "CRM data and donor or beneficiary records",
+      "private correspondence",
+      "unpublished budgets, prices, contracts, forecasts or strategy",
+      "credentials and secrets"
+    ]
+  },
+  "scope": {
+    "includes": [
+      "public organizational context",
+      "source-backed claims",
+      "terminology and communication rules",
+      "selected public project references"
+    ],
+    "excludes": [
+      "signal-engine implementation and operations",
+      "private commercial or personal data"
+    ]
+  },
+  "open_items": [
+    "VERIFY-001",
+    "VERIFY-002",
+    "VERIFY-003",
+    "VERIFY-004",
+    "COMPLETE-001",
+    "COMPLETE-002",
+    "COMPLETE-003"
+  ]
+}

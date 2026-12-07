@@ -1,0 +1,24 @@
+# Solvatten context
+
+> Canonical reviewed public knowledge for AI, humans and automation. Use the merged main branch and pin a commit. This repository is separate from signal-engine.
+
+`verified_public_source` means checked against public source content, not independent validation. Keep conditions, attribution and review dates. Do not use unresolved or deprecated claims as facts. This file is a navigation aid, not an access-control policy or a full fact export.
+
+## Core
+
+- [Manifest](context.json): paths, status vocabulary, privacy and consumption rules.
+- [Agent instructions](AGENTS.md): evidence and editing rules.
+- [Claims](evidence/claims.json): canonical claim records, including limitations.
+- [Sources](evidence/sources.json): public URLs, locators and access dates.
+- [Open items](evidence/backlog.md): gaps and verification work.
+
+## Topics
+
+- [Brand](brand/README.md): identity and asset permissions.
+- [Technology](technology/README.md): product scope and constraints.
+- [Evidence](evidence/README.md): status meanings and source policy.
+- [Impact](impact/README.md): measurement and attribution.
+- [Terminology](terminology/README.md): Swedish and English usage.
+- [Communication](communication/README.md): editorial guidance.
+- [Projects](projects/README.md): selected public cases.
+- [Governance](governance/README.md): review and ownership.

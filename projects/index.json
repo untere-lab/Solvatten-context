@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "coverage": "selected_public_examples_not_complete",
+  "projects": [
+    {
+      "id": "PROJECT-LUAPULA-ZAMBIA",
+      "name": "Luapula, Zambia",
+      "path": "projects/luapula-zambia.md",
+      "country": "Zambia",
+      "record_status": "verified_public_source",
+      "current_project_status": null,
+      "claim_ids": [
+        "PROJECT-002",
+        "VERIFY-004"
+      ],
+      "source_ids": [
+        "SRC-LUAPULA"
+      ],
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07"
+    }
+  ]
+}
