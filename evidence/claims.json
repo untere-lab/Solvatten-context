@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "claims": [
+    {
+      "id": "BRAND-001",
+      "domain": "brand",
+      "status": "verified_public_source",
+      "statement": "Solvatten is a Swedish innovation for treating and heating water with solar energy.",
+      "value": null,
+      "source_ids": [
+        "SRC-PRESS"
+      ],
+      "source_locator": "About Solvatten",
+      "conditions": "Use with the product limitations in TECH-005.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "BRAND-002",
+      "domain": "brand",
+      "status": "verified_public_source",
+      "statement": "Solvatten was developed by Petra Wadström.",
+      "value": null,
+      "source_ids": [
+        "SRC-ABOUT"
+      ],
+      "source_locator": "The story behind Solvatten",
+      "conditions": "Historical attribution.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "BRAND-003",
+      "domain": "brand",
+      "status": "verified_public_source",
+      "statement": "Solvatten AB develops and delivers the solution; Solvatten Insamlingsstiftelse funds projects through donations; Solvatten Charitable Foundation USA enables US donor support.",
+      "value": null,
+      "source_ids": [
+        "SRC-ABOUT"
+      ],
+      "source_locator": "How Solvatten Is Organized",
+      "conditions": "Keep the three entities distinct. This is a public role summary, not a statement of legal or tax status.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "TECH-001",
+      "domain": "technology",
+      "status": "verified_public_source",
+      "statement": "The unit holds 10 litres in two five-litre compartments.",
+      "value": {
+        "capacity_litres": 10,
+        "compartments": 2
+      },
+      "source_ids": [
+        "SRC-TECH"
+      ],
+      "source_locator": "Fill & open; How much does it hold?",
+      "conditions": "Capacity per unit, not daily output.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "TECH-002",
+      "domain": "technology",
+      "status": "verified_public_source",
+      "statement": "Treatment combines solar heat, ultraviolet light and exposure time.",
+      "value": null,
+      "source_ids": [
+        "SRC-TECH"
+      ],
+      "source_locator": "Time in the sun",
+      "conditions": "For microbiologically contaminated fresh water; apply TECH-005.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "TECH-003",
+      "domain": "technology",
+      "status": "verified_public_source",
+      "statement": "The website describes about 2–6 hours of treatment depending on conditions; an indicator signals completion.",
+      "value": null,
+      "source_ids": [
+        "SRC-TECH"
+      ],
+      "source_locator": "Clean hot water; How long does it take?; What does the green smiley mean?",
+      "conditions": "Direct sunlight and suitable conditions are required. Elapsed time alone is not a completion test. Follow the current user instructions.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "TECH-004",
+      "domain": "technology",
+      "status": "verified_public_source",
+      "statement": "Operation does not require electricity, batteries or fuel.",
+      "value": null,
+      "source_ids": [
+        "SRC-PRESS"
+      ],
+      "source_locator": "About Solvatten",
+      "conditions": "Operational energy statement, not a lifecycle or zero-emissions claim.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "TECH-005",
+      "domain": "technology",
+      "status": "verified_public_source",
+      "statement": "Solvatten does not remove salt, heavy metals or chemical contaminants.",
+      "value": null,
+      "source_ids": [
+        "SRC-TECH"
+      ],
+      "source_locator": "What does Solvatten not remove?",
+      "conditions": "Source-water suitability matters. Do not describe it as a universal purifier.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "IMPACT-001",
+      "domain": "impact",
+      "status": "verified_public_source",
+      "statement": "Where solar treatment replaces heating water with wood or charcoal, fuel use can decrease.",
+      "value": null,
+      "source_ids": [
+        "SRC-CLIMATE"
+      ],
+      "source_locator": "Solvatten as a Solution",
+      "conditions": "A conditional mechanism; magnitude depends on baseline fuel use, adoption and context. Not a verified emissions quantity.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "PROJECT-001",
+      "domain": "projects",
+      "status": "verified_public_source",
+      "statement": "The public project model gives local partners responsibility for needs analysis, distribution, training and follow-up; Solvatten provides technology and implementation support.",
+      "value": null,
+      "source_ids": [
+        "SRC-REPORTS"
+      ],
+      "source_locator": "Projects in Three Steps",
+      "conditions": "Describes the published model, not verified delivery in every project.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "PROJECT-002",
+      "domain": "projects",
+      "status": "verified_public_source",
+      "statement": "The public Luapula, Zambia case describes collaboration with Plan International Zambia and Plan International Canada, with distribution since 2023.",
+      "value": null,
+      "source_ids": [
+        "SRC-LUAPULA"
+      ],
+      "source_locator": "Opening paragraph; About the Partnership",
+      "conditions": "Historical public case. Current project status and independently evaluated outcomes have not been established.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": null
+    },
+    {
+      "id": "VERIFY-001",
+      "domain": "impact",
+      "status": "needs_verification",
+      "statement": "The about page reports over 800,000 people reached; the press page reports over 500,000. No canonical total is selected.",
+      "value": null,
+      "source_ids": [
+        "SRC-ABOUT",
+        "SRC-PRESS"
+      ],
+      "source_locator": "About page opening; Press / About Solvatten",
+      "conditions": "Conflicting public totals; do not aggregate or publish either as the current total.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Obtain a dated, approved total, definition of people reached, reporting period and reconciliation of the two pages."
+    },
+    {
+      "id": "VERIFY-002",
+      "domain": "evidence",
+      "status": "needs_verification",
+      "statement": "Quantitative microbiological performance and WHO-related wording require the underlying test documentation.",
+      "value": null,
+      "source_ids": [
+        "SRC-TECH"
+      ],
+      "source_locator": "Vad menas med rent vatten?",
+      "conditions": "Do not infer WHO approval, universal safety or organism-specific performance from website copy.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Add public laboratory reports, test protocols, organisms, conditions, product version and precise supported wording."
+    },
+    {
+      "id": "VERIFY-003",
+      "domain": "impact",
+      "status": "needs_verification",
+      "statement": "Numerical emissions reductions and climate certification claims require project-specific verification documents.",
+      "value": null,
+      "source_ids": [
+        "SRC-CLIMATE"
+      ],
+      "source_locator": "Invest in Climate Action with Solvatten",
+      "conditions": "Do not generalize a project result to every unit or represent a contribution as an offset.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Add public registry identifier, methodology/version, monitoring period, baseline, verifier and applicable issuance or retirement evidence."
+    },
+    {
+      "id": "VERIFY-004",
+      "domain": "projects",
+      "status": "needs_verification",
+      "statement": "Luapula outcome percentages and time or cost savings need methodological context before reuse.",
+      "value": null,
+      "source_ids": [
+        "SRC-LUAPULA"
+      ],
+      "source_locator": "Results",
+      "conditions": "Website-reported outcomes are not established causal effects or global averages.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Add the public report, survey dates, sample size, definitions, baseline, limitations and distinction between self-report and measurement."
+    },
+    {
+      "id": "COMPLETE-001",
+      "domain": "brand",
+      "status": "needs_completion",
+      "statement": "Approved visual assets, colour values, fonts and reuse permissions are not yet catalogued.",
+      "value": null,
+      "source_ids": [
+        "SRC-PRESS"
+      ],
+      "source_locator": "Image Bank & Press Materials",
+      "conditions": "Do not invent brand specifications or assume that public assets have an open licence.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Have the brand owner supply approved public asset references, versions and permitted uses."
+    },
+    {
+      "id": "COMPLETE-002",
+      "domain": "governance",
+      "status": "needs_completion",
+      "statement": "Named editorial owners and a content reuse licence must be confirmed by the repository owner.",
+      "value": null,
+      "source_ids": [],
+      "source_locator": "Repository setup",
+      "conditions": "No licence or staff responsibility is inferred from public website access.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Confirm public maintainer handles, domain review responsibilities and licensing in a reviewed pull request."
+    },
+    {
+      "id": "COMPLETE-003",
+      "domain": "technology",
+      "status": "needs_completion",
+      "statement": "A versioned public user manual and its applicable product version need to be linked.",
+      "value": null,
+      "source_ids": [
+        "SRC-TECH"
+      ],
+      "source_locator": "Frequently Asked Questions",
+      "conditions": "This repository is context, not a substitute for operating instructions. Do not derive storage, cleaning or safety instructions from summaries.",
+      "checked_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "resolution": "Add the approved manual URL, edition/date, language and supported product version."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "terms": [
+    {
+      "id": "TERM-001",
+      "sv": "Solvatten",
+      "en": "Solvatten",
+      "guidance": "Keep the name unchanged. Specify the product or legal entity when ambiguity matters.",
+      "claim_ids": [
+        "BRAND-001",
+        "BRAND-003"
+      ]
+    },
+    {
+      "id": "TERM-002",
+      "sv": "vattenbehandling",
+      "en": "water treatment",
+      "guidance": "Preferred general description; explain scope using the linked claims.",
+      "claim_ids": [
+        "TECH-002",
+        "TECH-005"
+      ]
+    },
+    {
+      "id": "TERM-003",
+      "sv": "säkert vatten",
+      "en": "safe water",
+      "guidance": "Use only with treatment conditions and contaminant limitations; never imply universal safety.",
+      "claim_ids": [
+        "TECH-003",
+        "TECH-005",
+        "VERIFY-002"
+      ]
+    },
+    {
+      "id": "TERM-004",
+      "sv": "nådda personer",
+      "en": "people reached",
+      "guidance": "Requires an agreed definition, period and counting method. Do not confuse people, households or units.",
+      "claim_ids": [
+        "VERIFY-001"
+      ]
+    },
+    {
+      "id": "TERM-005",
+      "sv": "utsläppsminskning",
+      "en": "emission reduction",
+      "guidance": "Requires baseline, boundary and period; distinguish estimates from verified project results.",
+      "claim_ids": [
+        "IMPACT-001",
+        "VERIFY-003"
+      ]
+    },
+    {
+      "id": "TERM-006",
+      "sv": "projektresultat",
+      "en": "project outcome",
+      "guidance": "Distinguish reported, measured and modelled results; keep the project context.",
+      "claim_ids": [
+        "VERIFY-004"
+      ]
+    }
+  ]
+}

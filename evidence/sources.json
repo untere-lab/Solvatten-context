@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-ABOUT",
+      "title": "About Solvatten",
+      "url": "https://solvatten.org/en/about-solvatten/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "The story behind Solvatten",
+        "How Solvatten Is Organized"
+      ],
+      "limitations": "Organization overview; reach conflicts with the press page."
+    },
+    {
+      "id": "SRC-PRESS",
+      "title": "Press & Media",
+      "url": "https://solvatten.org/en/press/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "About Solvatten",
+        "Image Bank & Press Materials"
+      ],
+      "limitations": "Press overview; reach conflicts with the about page. Asset reuse terms need separate review."
+    },
+    {
+      "id": "SRC-TECH",
+      "title": "How Solvatten Works",
+      "url": "https://solvatten.org/en/how-solvatten-works/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "Safe hot water in three steps",
+        "Frequently Asked Questions",
+        "Vad menas med rent vatten?"
+      ],
+      "limitations": "Product overview, limitations and FAQ. Underlying laboratory reports and current user manual were not reviewed."
+    },
+    {
+      "id": "SRC-CLIMATE",
+      "title": "Climate",
+      "url": "https://solvatten.org/en/climate/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "Solvatten as a Solution",
+        "Invest in Climate Action with Solvatten"
+      ],
+      "limitations": "Organization-published climate description; registry and verification documents were not reviewed."
+    },
+    {
+      "id": "SRC-REPORTS",
+      "title": "Reports and Archives",
+      "url": "https://solvatten.org/en/reports/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "Projects in Three Steps",
+        "Project Catalog"
+      ],
+      "limitations": "Project process is readable. No project catalogue rows were available in the retrieved page; this is not evidence that no projects exist."
+    },
+    {
+      "id": "SRC-THEMES",
+      "title": "Our Five Themes",
+      "url": "https://solvatten.org/en/projects-with-solvatten/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "Selected Projects with Solvatten"
+      ],
+      "limitations": "Public project discovery; not a complete project register."
+    },
+    {
+      "id": "SRC-LUAPULA",
+      "title": "Clean Water in Luapula, Zambia",
+      "url": "https://solvatten.org/en/clean-water-in-luapula-zambia/",
+      "publisher": "Solvatten",
+      "source_type": "first_party_public_webpage",
+      "language": "en",
+      "accessed_on": "2026-12-07",
+      "review_due": "2027-03-07",
+      "access_method": "web_page_text",
+      "locators": [
+        "About the Project",
+        "Results",
+        "About the Partnership"
+      ],
+      "limitations": "Public case study. Survey sample, dates and methodology are not supplied in the retrieved text."
+    }
+  ]
+}
